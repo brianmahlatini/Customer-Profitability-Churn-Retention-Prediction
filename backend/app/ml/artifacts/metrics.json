@@ -1,0 +1,189 @@
+{
+  "selected_model": "LogisticRegression baseline",
+  "target": "churned_next_90d",
+  "business_objective": "Prioritise profitable retention interventions for customers with high churn risk.",
+  "model_comparison": [
+    {
+      "model": "LogisticRegression baseline",
+      "roc_auc": 0.6503,
+      "pr_auc": 0.2572,
+      "recall": 0.7627,
+      "precision": 0.2083,
+      "f1": 0.3273,
+      "brier_score": 0.222,
+      "decision_threshold": 0.3852,
+      "calibration": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "mean_predicted": 0.0508,
+          "actual_churn_rate": 0.0,
+          "customers": 22
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "mean_predicted": 0.1587,
+          "actual_churn_rate": 0.1613,
+          "customers": 31
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "mean_predicted": 0.251,
+          "actual_churn_rate": 0.1132,
+          "customers": 53
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "mean_predicted": 0.3535,
+          "actual_churn_rate": 0.0789,
+          "customers": 76
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "mean_predicted": 0.4443,
+          "actual_churn_rate": 0.1154,
+          "customers": 52
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "mean_predicted": 0.5409,
+          "actual_churn_rate": 0.2308,
+          "customers": 65
+        },
+        {
+          "lower": 0.6,
+          "upper": 0.7,
+          "mean_predicted": 0.637,
+          "actual_churn_rate": 0.1579,
+          "customers": 38
+        },
+        {
+          "lower": 0.7,
+          "upper": 0.8,
+          "mean_predicted": 0.7431,
+          "actual_churn_rate": 0.2593,
+          "customers": 27
+        },
+        {
+          "lower": 0.8,
+          "upper": 0.9,
+          "mean_predicted": 0.8552,
+          "actual_churn_rate": 0.4667,
+          "customers": 15
+        },
+        {
+          "lower": 0.9,
+          "upper": 1.0,
+          "mean_predicted": 0.9172,
+          "actual_churn_rate": 0.2,
+          "customers": 5
+        }
+      ]
+    },
+    {
+      "model": "XGBoost stronger_model",
+      "roc_auc": 0.603,
+      "pr_auc": 0.2241,
+      "recall": 0.8814,
+      "precision": 0.1812,
+      "f1": 0.3006,
+      "brier_score": 0.1287,
+      "decision_threshold": 0.1076,
+      "calibration": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "mean_predicted": 0.0539,
+          "actual_churn_rate": 0.0761,
+          "customers": 92
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.2,
+          "mean_predicted": 0.1534,
+          "actual_churn_rate": 0.1528,
+          "customers": 216
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.3,
+          "mean_predicted": 0.2302,
+          "actual_churn_rate": 0.2414,
+          "customers": 58
+        },
+        {
+          "lower": 0.3,
+          "upper": 0.4,
+          "mean_predicted": 0.3278,
+          "actual_churn_rate": 0.3333,
+          "customers": 15
+        },
+        {
+          "lower": 0.4,
+          "upper": 0.5,
+          "mean_predicted": 0.4631,
+          "actual_churn_rate": 0.0,
+          "customers": 1
+        },
+        {
+          "lower": 0.5,
+          "upper": 0.6,
+          "mean_predicted": 0.5564,
+          "actual_churn_rate": 0.0,
+          "customers": 2
+        }
+      ]
+    }
+  ],
+  "financial_value_at_top_15_percent": {
+    "targeted_customers": 57,
+    "expected_value": 203.76,
+    "avg_value_per_customer": 3.57
+  },
+  "feature_groups": {
+    "revenue_and_cost": [
+      "gross_revenue_12m",
+      "discounts_12m",
+      "cogs_12m",
+      "returns_value_12m",
+      "service_cost_12m",
+      "acquisition_cost_allocated",
+      "estimated_profit_12m",
+      "profit_margin"
+    ],
+    "behavior": [
+      "purchase_frequency_90d",
+      "avg_order_value",
+      "days_since_last_purchase",
+      "returns_rate"
+    ],
+    "engagement": [
+      "email_open_rate",
+      "campaign_click_rate",
+      "app_sessions_30d"
+    ],
+    "service_quality": [
+      "complaint_count_90d",
+      "support_tickets_90d",
+      "nps_score"
+    ],
+    "customer_profile": [
+      "segment",
+      "region",
+      "primary_channel",
+      "loyalty_tier",
+      "tenure_months"
+    ]
+  },
+  "dataset": {
+    "customers": 1600,
+    "churn_rate": 0.1525,
+    "profitable_customer_rate": 0.6325,
+    "total_estimated_profit": 424158.17
+  }
+}
