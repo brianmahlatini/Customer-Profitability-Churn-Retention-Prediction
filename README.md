@@ -1,5 +1,7 @@
 # Customer Profitability, Churn & Retention Prediction
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 A senior-level full-stack machine learning project that predicts customer churn risk, estimates customer profitability, segments customers by commercial value, explains key churn drivers, and ranks retention opportunities by expected financial value.
 
 ## Features
